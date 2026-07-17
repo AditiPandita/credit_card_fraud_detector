@@ -1,0 +1,1 @@
+Engineered and developed a machine learning–based fraud detection system capable of analyzing transaction patterns and identifying potentially fraudulent activities through intelligent classification techniques.
